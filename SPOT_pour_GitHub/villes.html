@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPOT pour les villes et les marques</title>
+  <meta name="description" content="Un tableau de bord pour savoir quand vos terrains sont utilisés, et des tournois de quartier pour les marques de sport.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html">SPOT</a>
+      <input class="menu-case" type="checkbox" id="menu-case">
+      <label class="menu-bouton" for="menu-case">Menu</label>
+      <nav class="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="application.html">L’application</a></li>
+          <li><a href="offres.html">Offres et tarifs</a></li>
+          <li><a href="villes.html" aria-current="page">Villes et marques</a></li>
+          <li><a href="faq.html">Questions</a></li>
+          <li><a href="informations.html">Informations</a></li>
+          <li><a href="formulaire.html">Formulaire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="bandeau">
+      <div class="conteneur">
+        <h1>Vos terrains existent déjà. Qui les utilise, et quand ?</h1>
+        <p>SPOT aide les services des sports à remplir leurs équipements en accès libre.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="conteneur">
+        <div class="duo">
+          <div>
+            <h2>Pour les services des sports</h2>
+            <ul>
+              <li><strong>Mesurer :</strong> le nombre de matchs et de joueurs par terrain et par jour.</li>
+              <li><strong>Remplir :</strong> repérer les créneaux creux et y proposer des matchs.</li>
+              <li><strong>Informer :</strong> prévenir les joueurs quand un terrain est fermé ou réservé.</li>
+            </ul>
+            <p>Les chiffres portent sur les matchs passés par SPOT, pas sur tous les usages du terrain.</p>
+          </div>
+          <figure>
+            <img src="images/tableau-de-bord.svg" width="960" height="600" alt="Graphique fictif de l’occupation d’un city-stade : 25 % le lundi, 90 % le samedi.">
+            <figcaption>Maquette avec des données fictives.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <h2>Devenir ville pilote</h2>
+        <ol class="etapes">
+          <li><h3>Un rendez-vous</h3><p>30 minutes avec votre service des sports pour choisir deux ou trois terrains.</p></li>
+          <li><h3>Trois mois de matchs</h3><p>On forme les équipes et on compte les participants, sans frais pour la ville.</p></li>
+          <li><h3>Un bilan écrit</h3><p>Fréquentation, retours des joueurs, puis une proposition de licence si le test est concluant.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="marques">
+      <div class="conteneur">
+        <h2>Pour les marques de sport</h2>
+        <p>Un tournoi de quartier, un terrain rénové à vos couleurs ou du matériel prêté pendant les matchs : chaque opération se prépare avec la ville concernée, qui reste propriétaire de ses équipements.</p>
+        <p>Les données personnelles des joueurs ne sont jamais vendues aux marques.</p>
+        <a class="bouton bouton-violet" href="formulaire.html">Demander un devis</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>SPOT, projet étudiant du M2 Management des organisations sportives, Université Paris Nanterre.</p>
+      <p><a href="formulaire.html">Nous contacter</a></p>
+      <p><a href="faq.html#credits">Crédits et données personnelles</a></p>
+    </div>
+  </footer>
+</body>
+</html>
